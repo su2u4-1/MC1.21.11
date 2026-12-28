@@ -1,0 +1,5 @@
+scoreboard players add #mn pillar 1
+execute if block ~ ~ ~ minecraft:stone_brick_stairs[facing=north] run return run function zpillar:stair_to_mossy_north
+execute if block ~ ~ ~ minecraft:stone_brick_stairs[facing=south] run return run function zpillar:stair_to_mossy_south
+execute if block ~ ~ ~ minecraft:stone_brick_stairs[facing=east] run return run function zpillar:stair_to_mossy_east
+execute if block ~ ~ ~ minecraft:stone_brick_stairs[facing=west] run return run function zpillar:stair_to_mossy_west
